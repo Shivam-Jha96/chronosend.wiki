@@ -1,5 +1,3 @@
-# For Recipients and Opt-Out
-
 Received a message from SchedulerBot—or an invite from a friend to opt in? Here is everything you need to know. You are always in control of what you receive.
 
 ---
