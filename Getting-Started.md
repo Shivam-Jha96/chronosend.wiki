@@ -1,5 +1,3 @@
-# Getting Started
-
 Getting started with SchedulerBot takes less than a minute—everything happens right inside WhatsApp.
 
 ---
