@@ -1,5 +1,3 @@
-# Scheduling and Managing Messages
-
 SchedulerBot understands everyday natural language—you don't need to memorize special syntax to schedule a message.
 
 ---
