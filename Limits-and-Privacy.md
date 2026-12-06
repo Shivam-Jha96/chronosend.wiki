@@ -1,5 +1,3 @@
-# Limits and Privacy
-
 SchedulerBot is built to keep messaging reliable, spam-free, and private.
 
 ---
