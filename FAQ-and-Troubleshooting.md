@@ -1,5 +1,3 @@
-# FAQ and Troubleshooting
-
 Quick answers to common questions and solutions for any message you might see from SchedulerBot.
 
 ---
