@@ -1,4 +1,4 @@
-SchedulerBot is built to keep messaging reliable, spam-free, and private.
+Chronosend is built to keep messaging reliable, spam-free, and private.
 
 ---
 
@@ -25,4 +25,4 @@ Your scheduled messages are treated as private from the moment you send them:
   - If delivered by **Automatic Bot Backup**, your message text and personal send link are permanently erased **immediately** upon delivery.
   - If you send it yourself via **Personal Send**, or if the schedule is cancelled, fails, or expires, your message text and personal send link are permanently erased **within 24 hours**.
 - **Basic delivery records:** Non-content schedule records (such as status and timestamps) are automatically cleared after **90 days**.
-- **Opt-in and opt-out choices:** Your consent (`START` / `YES`) and opt-out (`STOP` / `UNSUBSCRIBE`) preferences are kept for **2 years** so SchedulerBot always honors your wishes.
+- **Opt-in and opt-out choices:** Your consent (`START` / `YES`) and opt-out (`STOP` / `UNSUBSCRIBE`) preferences are kept for **2 years** so Chronosend always honors your wishes.

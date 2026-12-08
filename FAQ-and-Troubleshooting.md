@@ -1,11 +1,11 @@
-Quick answers to common questions and solutions for any message you might see from SchedulerBot.
+Quick answers to common questions and solutions for any message you might see from Chronosend.
 
 ---
 
 ## Frequently Asked Questions
 
 **Will I still get my scheduled reminder cards if I haven't chatted with the bot in over 24 hours?**
-Yes. All advance notices, Personal Send cards, nudges, and Automatic Bot Backup deliveries still arrive even if more than 24 hours have passed since your last message to SchedulerBot.
+Yes. All advance notices, Personal Send cards, nudges, and Automatic Bot Backup deliveries still arrive even if more than 24 hours have passed since your last message to Chronosend.
 
 **Can I schedule messages in Hinglish or other natural phrasing?**
 Yes! For example: `"Kal subah 9 baje Raj (+919811112222) ko bol dena ki standup 10 baje hai"`.
@@ -20,7 +20,7 @@ Not yet—there is currently no command to list upcoming schedules.
 Timezone is detected automatically from your WhatsApp phone number's country code (`+971`, `+91`, `+44`, `+1`, with all other codes defaulting to India Standard Time). There is no manual timezone command right now.
 
 **Can I schedule recurring messages, group messages, or photos?**
-Not yet. SchedulerBot currently supports one-time, plain-text, 1-on-1 messages only.
+Not yet. Chronosend currently supports one-time, plain-text, 1-on-1 messages only.
 
 ---
 

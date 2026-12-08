@@ -1,16 +1,16 @@
-Getting started with SchedulerBot takes less than a minute—everything happens right inside WhatsApp.
+Getting started with Chronosend takes less than a minute—everything happens right inside WhatsApp.
 
 ---
 
 ## 1. Start Your First Chat (Automatic Setup)
 
-There is no sign-up form, password, or separate app to install. Simply send any message to SchedulerBot on WhatsApp, and your account is set up automatically using your WhatsApp phone number and profile name.
+There is no sign-up form, password, or separate app to install. Simply send any message to Chronosend on WhatsApp, and your account is set up automatically using your WhatsApp phone number and profile name.
 
 ---
 
 ## 2. Set Your Display Name
 
-When SchedulerBot delivers a message via Automatic Bot Backup, your recipient sees your name so they know who it's from.
+When Chronosend delivers a message via Automatic Bot Backup, your recipient sees your name so they know who it's from.
 
 To set or update your display name at any time, send:
 
@@ -29,7 +29,7 @@ NAME Alice
 
 ## 3. Automatic Timezone Detection
 
-SchedulerBot automatically detects your timezone from your WhatsApp phone number's country code:
+Chronosend automatically detects your timezone from your WhatsApp phone number's country code:
 
 | Country Code | Detected Timezone |
 | :--- | :--- |
@@ -49,7 +49,7 @@ Anyone can receive a message when you send it yourself using the **Personal Send
 
 However, for **Automatic Bot Backup** (where the bot delivers the message if you're busy), the recipient must opt in first:
 
-1. When you schedule a message to someone who hasn't opted in yet, SchedulerBot will give you a ready-to-share invite link (`https://wa.me/<Bot Number>?text=START`).
+1. When you schedule a message to someone who hasn't opted in yet, Chronosend will give you a ready-to-share invite link (`https://wa.me/<Bot Number>?text=START`).
 2. Forward that link to your recipient and ask them to tap it and send **`START`** or **`YES`** (they can also send `START <your phone number>`).
 3. Once they opt in, their permission stays valid for **2 years**.
 

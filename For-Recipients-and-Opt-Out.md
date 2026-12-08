@@ -1,4 +1,4 @@
-Received a message from SchedulerBot—or an invite from a friend to opt in? Here is everything you need to know. You are always in control of what you receive.
+Received a message from Chronosend—or an invite from a friend to opt in? Here is everything you need to know. You are always in control of what you receive.
 
 ---
 
@@ -14,10 +14,10 @@ When someone schedules a message to you and **Automatic Bot Backup** delivers it
 
 ## How to Opt In
 
-SchedulerBot only delivers Automatic Bot Backup messages to people who have opted in.
+Chronosend only delivers Automatic Bot Backup messages to people who have opted in.
 
 - **From an invite link:** Tap the `wa.me` link your friend shared and send **`START`** or **`YES`**.
-- **Directly in chat:** Send **`START`** or **`YES`** to SchedulerBot.
+- **Directly in chat:** Send **`START`** or **`YES`** to Chronosend.
 - **For a specific sender:** Send **`START <sender's phone number>`** (in international format, e.g., `START +919876543210`).
 
 Your opt-in stays valid for **2 years** (and also clears any previous global opt-out if you decide to opt back in later).
@@ -37,7 +37,7 @@ UNSUBSCRIBE Sender Name
 
 **Example:** `UNSUBSCRIBE Alice`
 
-- If more than one sender uses that name, SchedulerBot will show you a list (or ask you to reply with a number like `1`, `2`, or `Both` within 15 minutes) so you can choose the right person.
+- If more than one sender uses that name, Chronosend will show you a list (or ask you to reply with a number like `1`, `2`, or `Both` within 15 minutes) so you can choose the right person.
 
 ### Stop All Bot Messages
 Send **`STOP`** in the chat, or tap the **`🛑 STOP / Opt-Out`** button on any bot-delivered message.
@@ -48,4 +48,4 @@ Send **`STOP`** in the chat, or tap the **`🛑 STOP / Opt-Out`** button on any 
 
 ## Note on Words Like "Cancel", "End", or "Quit"
 
-> **Important:** Sending `Cancel`, `End`, or `Quit` **does not** unsubscribe you from SchedulerBot. Those words are ignored for opt-out so you don't accidentally block messages. To opt out, always use **`UNSUBSCRIBE <Sender Name>`** or **`STOP`**.
+> **Important:** Sending `Cancel`, `End`, or `Quit` **does not** unsubscribe you from Chronosend. Those words are ignored for opt-out so you don't accidentally block messages. To opt out, always use **`UNSUBSCRIBE <Sender Name>`** or **`STOP`**.

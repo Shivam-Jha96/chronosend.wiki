@@ -1,10 +1,10 @@
-SchedulerBot understands everyday natural language—you don't need to memorize special syntax to schedule a message.
+Chronosend understands everyday natural language—you don't need to memorize special syntax to schedule a message.
 
 ---
 
 ## How to Schedule a Message
 
-Just send a plain-text message to SchedulerBot telling it **who**, **when**, and **what** to send.
+Just send a plain-text message to Chronosend telling it **who**, **when**, and **what** to send.
 
 ### Natural-Language Examples (English & Hinglish)
 
@@ -17,9 +17,9 @@ Just send a plain-text message to SchedulerBot telling it **who**, **when**, and
 ### What If You Leave Out a Phone Number or Time?
 
 - **Missing phone number** (e.g., `"Remind John tomorrow at 10am to call the client"`):
-  SchedulerBot will ask you to reply with the recipient's phone number in international format starting with `+` (such as `+14155550199`) **or** share a WhatsApp Contact Card within **15 minutes**.
+  Chronosend will ask you to reply with the recipient's phone number in international format starting with `+` (such as `+14155550199`) **or** share a WhatsApp Contact Card within **15 minutes**.
 - **Missing time:**
-  If you don't mention a time, SchedulerBot defaults to **1 hour from now**.
+  If you don't mention a time, Chronosend defaults to **1 hour from now**.
 
 ---
 
@@ -50,7 +50,7 @@ Every stage gives you simple one-tap buttons right inside WhatsApp:
 
 ### On the Scheduled Time Card
 - **`wa.me` link button** — Opens your personal WhatsApp chat with the recipient, with your message pre-filled and ready to send.
-- **`✅ I Sent It`** — Lets SchedulerBot know you sent the message yourself, so Automatic Bot Backup won't send a duplicate.
+- **`✅ I Sent It`** — Lets Chronosend know you sent the message yourself, so Automatic Bot Backup won't send a duplicate.
 
 ### On the 3-Minute Nudge Card
 - **`wa.me` link button** — Opens your personal WhatsApp chat with the pre-filled message.
@@ -61,7 +61,7 @@ Every stage gives you simple one-tap buttons right inside WhatsApp:
 
 ## What Isn't Supported Yet
 
-To keep things simple and reliable, SchedulerBot currently supports **one-time, plain-text, 1-on-1 messages only**:
+To keep things simple and reliable, Chronosend currently supports **one-time, plain-text, 1-on-1 messages only**:
 
 - **No time changes on existing schedules:** You can edit the message text using `✏️ Edit Message`, but to change the scheduled time, tap **`❌ Cancel`** (or **`❌ Cancel Schedule`**) and send a new schedule.
 - **No list/view command:** There is no command to list all upcoming schedules.
